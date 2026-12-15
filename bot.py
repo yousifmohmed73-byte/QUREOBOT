@@ -41,7 +41,7 @@ import qureo
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.path.join(BASE_DIR, "data.db")
 
-ADMIN_ID = 5773406187
+ADMIN_ID = 8993549019
 BOT_NAME = "Kiro Solver"
 
 FREE_CREDITS = 1
